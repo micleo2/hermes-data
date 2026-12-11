@@ -1,0 +1,23 @@
+{
+  "avgGCPause": 0.001955250493670886,
+  "externalBytes": 52542,
+  "finalHeapSize": 33554432,
+  "heapSize": 33554432,
+  "maxGCPause": 0.002768512,
+  "numCollections": 89,
+  "peakAllocatedBytes": 25403672,
+  "peakRSS": 890650624,
+  "perfEvents": {
+    "perfEvent_L1-dcache-load-misses": 68678452,
+    "perfEvent_L1-icache-load-misses": 20222550,
+    "perfEvent_cpu-cycles": 6312101749,
+    "perfEvent_instructions": 10738703465,
+    "perfEvent_major-faults": 0
+  },
+  "sha": "942bdabdc8e6a6b37649b6077e7a8b4e60bfb9aa",
+  "timestamp": "2026-12-11T21:18:18Z",
+  "totalCPUTime": 2.641096000000001,
+  "totalGCCPUTime": 0.15649200000000002,
+  "totalGCTime": 0.15446478899999996,
+  "totalTime": 2.651819638
+}
